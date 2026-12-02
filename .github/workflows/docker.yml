@@ -14,17 +14,6 @@ jobs:
       - name: Baixar o código
         uses: actions/checkout@v4
 
-      - name: Verificar token
-        env:
-          TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
-        run: |
-          if [ -z "$TOKEN" ]; then
-            echo "ERRO: token vazio"
-            exit 1
-          else
-            echo "Token recebido corretamente"
-          fi
-
       - name: Fazer login no Docker Hub
         uses: docker/login-action@v3
         with:
@@ -39,3 +28,4 @@ jobs:
           tags: |
             ${{ secrets.DOCKERHUB_USERNAME }}/meu-site:latest
             ${{ secrets.DOCKERHUB_USERNAME }}/meu-site:${{ github.run_number }}
+            

@@ -1,11 +1,54 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <title>Site implantado</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site do Vyni - Deploy Automático</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #f8fafc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background-color: #334155;
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+      text-align: center;
+      max-width: 500px;
+    }
+    h1 {
+      color: #38bdf8;
+      margin-bottom: 16px;
+    }
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #cbd5e1;
+    }
+    .badge {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 8px 16px;
+      background-color: #0284c7;
+      color: white;
+      border-radius: 20px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+  </style>
 </head>
 <body>
-    <h1>Aplicação publicada com pipeline!</h1>
-    <p> Vynicius dos Reis </p>
+  <div class="card">
+    <h1>🚀 Deploy Atualizado!</h1>
+    <p>Este site foi atualizado automaticamente utilizando GitHub Actions, Docker Hub e Render.</p>
+    <span class="badge">Versão 2.0 • Online</span>
+  </div>
 </body>
 </html>
